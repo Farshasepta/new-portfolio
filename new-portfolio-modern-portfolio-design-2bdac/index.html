@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Web Developer & Informatics Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Portfolio.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Farsha</span><br>
+                    Web Developer &<br>Informatics Student
+                </h1>
+                <p class="hero-description">
+                    Passionate about creating beautiful, functional, and user-centered digital experiences. 
+                    I specialize in building modern web applications with clean code and elegant design.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="img/IMG_0043.JPG" alt="Profile" class="profile-img">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">
+                        Hello! I'm a dedicated Informatics student with a deep passion for web development and technology.
+                    </p>
+                    <p>
+                        My journey into the world of programming began with curiosity about how websites work, 
+                        and it has evolved into a career path that I'm deeply passionate about. I believe in 
+                        writing clean, maintainable code and creating experiences that are both beautiful and functional.
+                    </p>
+                    <p>
+                        Currently pursuing my degree in Informatics, I continuously expand my knowledge through 
+                        academic projects, personal initiatives, and staying updated with the latest industry trends. 
+                        I thrive on challenges and love turning complex problems into elegant solutions.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">2+</span>
+                            <span class="stat-label">Years Learning</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Certificates</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-card">
+                        <img src="img/IMG_0028.JPG" alt="Profile" class="about-img">                  
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <p class="section-subtitle">Tools and technologies I work with</p>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>HTML</h3>
+                    <p>Semantic markup, accessibility, SEO optimization</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>CSS</h3>
+                    <p>Modern CSS, Flexbox, Grid, animations, responsive design</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                            <polyline points="2 17 12 22 22 17"/>
+                            <polyline points="2 12 12 17 22 12"/>
+                        </svg>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>ES6+, DOM manipulation, async programming, APIs</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="8" rx="2"/>
+                            <rect x="2" y="14" width="20" height="8" rx="2"/>
+                            <line x1="6" y1="6" x2="6" y2="6"/>
+                            <line x1="6" y1="18" x2="6" y2="18"/>
+                        </svg>
+                    </div>
+                    <h3>PHP</h3>
+                    <p>Server-side scripting, OOP, modern PHP practices</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                            <path d="M2 17l10 5 10-5"/>
+                            <path d="M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Laravel</h3>
+                    <p>MVC architecture, Eloquent ORM, Blade templates</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                            <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                            <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                        </svg>
+                    </div>
+                    <h3>MySQL</h3>
+                    <p>Database design, queries, optimization, relationships</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+                            <path d="M2 12h20"/>
+                        </svg>
+                    </div>
+                    <h3>WordPress</h3>
+                    <p>Theme development, plugins, customization, WooCommerce</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+                            <path d="M2 2l7.586 7.586"/>
+                            <circle cx="11" cy="11" r="2"/>
+                        </svg>
+                    </div>
+                    <h3>Figma</h3>
+                    <p>UI/UX design, prototyping, wireframing, collaboration</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 12h8"/>
+                            <path d="M12 8v8"/>
+                        </svg>
+                    </div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control, branching, collaboration, CI/CD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Some of my recent work</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/FinSmart.png" alt="FinSmart">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-small view-project-btn" data-image="img/FinSmart.png" data-title="FinSmart">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>FinSmart</h3>
+                        <p>A smart financial management application for personal finance tracking and analysis.</p>
+                        <div class="project-tags">
+                            <span class="tag">Next.js</span>
+                            <span class="tag">Vercel</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/IhyaQu.png" alt="IhyaQu">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-small view-project-btn" data-image="img/IhyaQu.png" data-title="Ihyaul Qur'an">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                    <h3>Ihyaul Qur'an</h3>
+                        <p>This is my first project. It's a simple web application for learning the Quran.</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">PHP</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/MyFirstPortfolio.png" alt="My First Portfolio">
+                        <div class="project-overlay">
+                            <a href="#" class="btn btn-small view-project-btn" data-image="img/MyFirstPortfolio.png" data-title="My First Portfolio">View Project</a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>My First Portfolio</h3>
+                        <p>A simple yet elegant portfolio website to showcase my work and skills.</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section class="certificates section" id="certificates">
+        <div class="container">
+            <h2 class="section-title">Certificates</h2>
+            <p class="section-subtitle">Achievements and certifications</p>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23fafafa' width='400' height='300'/%3E%3Crect x='20' y='20' width='360' height='260' fill='none' stroke='%23333' stroke-width='2'/%3E%3Ccircle cx='200' cy='150' r='40' fill='%23f0f0f0'/%3E%3Ctext x='200' y='230' font-family='Arial' font-size='16' text-anchor='middle' fill='%23333'%3ECertificate%3C/text%3E%3C/svg%3E" alt="Web Development Certificate">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Web Development Bootcamp</h3>
+                        <p>Complete Full-Stack Web Development Program</p>
+                        <span class="cert-date">2024</span>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23fafafa' width='400' height='300'/%3E%3Crect x='20' y='20' width='360' height='260' fill='none' stroke='%23333' stroke-width='2'/%3E%3Cpolygon points='200,110 220,140 200,170 180,140' fill='%23f0f0f0'/%3E%3Ctext x='200' y='230' font-family='Arial' font-size='16' text-anchor='middle' fill='%23333'%3ECertificate%3C/text%3E%3C/svg%3E" alt="JavaScript Certification">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Advanced JavaScript</h3>
+                        <p>Modern JavaScript ES6+ Mastery</p>
+                        <span class="cert-date">2024</span>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23fafafa' width='400' height='300'/%3E%3Crect x='20' y='20' width='360' height='260' fill='none' stroke='%23333' stroke-width='2'/%3E%3Crect x='180' y='130' width='40' height='40' fill='%23f0f0f0'/%3E%3Ctext x='200' y='230' font-family='Arial' font-size='16' text-anchor='middle' fill='%23333'%3ECertificate%3C/text%3E%3C/svg%3E" alt="UI/UX Design Certificate">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>UI/UX Design Fundamentals</h3>
+                        <p>User Interface and Experience Design</p>
+                        <span class="cert-date">2023</span>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23fafafa' width='400' height='300'/%3E%3Crect x='20' y='20' width='360' height='260' fill='none' stroke='%23333' stroke-width='2'/%3E%3Ccircle cx='200' cy='150' r='40' fill='%23f0f0f0'/%3E%3Ctext x='200' y='230' font-family='Arial' font-size='16' text-anchor='middle' fill='%23333'%3ECertificate%3C/text%3E%3C/svg%3E" alt="Laravel Certification">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Laravel Framework</h3>
+                        <p>Professional Laravel Development</p>
+                        <span class="cert-date">2023</span>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23fafafa' width='400' height='300'/%3E%3Crect x='20' y='20' width='360' height='260' fill='none' stroke='%23333' stroke-width='2'/%3E%3Cpolygon points='200,110 220,140 200,170 180,140' fill='%23f0f0f0'/%3E%3Ctext x='200' y='230' font-family='Arial' font-size='16' text-anchor='middle' fill='%23333'%3ECertificate%3C/text%3E%3C/svg%3E" alt="Database Design Certificate">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Database Design & SQL</h3>
+                        <p>Advanced Database Management</p>
+                        <span class="cert-date">2023</span>
+                    </div>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-image">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%23fafafa' width='400' height='300'/%3E%3Crect x='20' y='20' width='360' height='260' fill='none' stroke='%23333' stroke-width='2'/%3E%3Crect x='180' y='130' width='40' height='40' fill='%23f0f0f0'/%3E%3Ctext x='200' y='230' font-family='Arial' font-size='16' text-anchor='middle' fill='%23333'%3ECertificate%3C/text%3E%3C/svg%3E" alt="Responsive Web Design">
+                    </div>
+                    <div class="certificate-info">
+                        <h3>Responsive Web Design</h3>
+                        <p>Mobile-First Development Practices</p>
+                        <span class="cert-date">2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section" id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & Activities</h2>
+            <p class="section-subtitle">My journey and involvement</p>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3>Academic Projects Lead</h3>
+                        <p class="timeline-org">University Informatics Department</p>
+                        <p>Leading a team of students in developing innovative solutions for real-world problems. Managing project timelines, code reviews, and presentations.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - 2024</span>
+                        <h3>Web Development Competition</h3>
+                        <p class="timeline-org">National Hackathon</p>
+                        <p>Participated in a 48-hour hackathon, developing a sustainable tourism platform. Awarded 2nd place for innovation and technical implementation.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - Present</span>
+                        <h3>Member</h3>
+                        <p class="timeline-org">Computer Science Student Association</p>
+                        <p>Active member organizing workshops, tech talks, and coding bootcamps for fellow students. Promoting knowledge sharing and community building.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - 2023</span>
+                        <h3>Freelance Web Developer</h3>
+                        <p class="timeline-org">Self-Employed</p>
+                        <p>Developed custom websites for small businesses and startups. Created responsive designs, implemented CMS solutions, and provided ongoing maintenance.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022</span>
+                        <h3>Programming Contest Participant</h3>
+                        <p class="timeline-org">Regional ACM-ICPC</p>
+                        <p>Competed in algorithmic problem-solving contest. Developed strong analytical thinking and efficient coding practices under time pressure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's work together</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Feel free to reach out!</p>
+                    
+                    <div class="contact-methods">
+                        <a href="https://wa.me/1234567890" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                                </svg>
+                            </div>
+                            <span>WhatsApp</span>
+                        </a>
+                        <a href="https://instagram.com/yourusername" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </div>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://linkedin.com/in/yourusername" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                                    <rect x="2" y="9" width="4" height="12"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </div>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/yourusername" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                                </svg>
+                            </div>
+                            <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Project inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo">Portfolio.</span>
+                    <p>Building digital experiences with passion and precision.</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://instagram.com/yourusername" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                            <rect x="2" y="9" width="4" height="12"/>
+                            <circle cx="4" cy="4" r="2"/>
+                        </svg>
+                    </a>
+                    <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Your Name. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Lightbox Modal -->
+    <div class="project-lightbox" id="projectLightbox">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-container">
+            <button class="lightbox-close" aria-label="Close lightbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <img id="lightboxImage" src="" alt="" class="lightbox-image">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+            </div>
+            <button class="lightbox-nav lightbox-prev" aria-label="Previous image">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button class="lightbox-nav lightbox-next" aria-label="Next image">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
